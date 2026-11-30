@@ -14,20 +14,20 @@ ___
    
 <div align="center">
   
-![Nukos fighting! Someone stop them!!!](nukoFight.gif) ![more nukos fighting!!!! god why are they doing this!!!](nukoFight2.gif) ![a concerened nuko demanding they cease their fighting!](nukoStopItやめて.gif)**....FUCKASS ABOUT ME....**![a nuko shouting good luck!](goodluck.gif) ![a nuko running around frantically, he looks very stressed](stressednuko.gif)
+![Nukos fighting! Someone stop them!!!](nukoFight.gif) ![more nukos fighting!!!! god why are they doing this!!!](nukoFight2.gif) ![a concerened nuko demanding they cease their fighting!](nukoStopItやめて.gif)**....USER INFO/INTRO!!....**![a nuko shouting good luck!](goodluck.gif) ![a nuko running around frantically, he looks very stressed](stressednuko.gif)
 ___
 <img src="https://github.com/bakatantan/assets/blob/main/mikucatdance-background-removed-2026-11-24_02-44-23.gif?raw=true" height=200 align=right>
 <div align=center>
 <ins>☘︎. halloo.. my name is pop/merk ^^</ins>
 
->꒱im a bit 2 socially recluse for friends but i\
->. love getting 2 meet ppl on pt!\
-. im super shy and am usually high and/or drunk,,\
-. (easier 2 interact w ppl when ur not sober TxT)\
-. im also 21 and prefer 2 talk 2 ppl more mature than i\
->. am,, i like anything related to girls media\
->. (shoujou ai/yuri/gl) so if ur also into that\
->꒱ pls come talk 2 me!!!!
+u can call me pretty much whateva tho :3\
+im super easily overwhelmed and kinda sensitive,, soz may\
+run away from you if i get stupid tho lol,,,\
+i like nso and other tortured girl media so if ur the same\
+*please!* talk to me!!!!!!! i also dont mind just idling\
+2gether in silence for like swag points :333\
+if u read this far,, GET OUT OF HERE U NERD!!!!!!!!\
+(jk :3 ty hehe,,)
 ____
 > **WARNING**
 > This pony likes to run away a lot when she's nervous!!! If she dashes on you, feel free to shake ur head all disappointed like, she will feel it and know she needs to do better ^^
