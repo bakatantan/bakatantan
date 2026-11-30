@@ -21,8 +21,8 @@ ___
 <ins>☘︎. halloo.. my name is pop/merk ^^</ins>
 
 u can call me pretty much whateva tho :3\
-im super easily overwhelmed and kinda sensitive,, soz may\
-run away from you if i get stupid tho lol,,,\
+im super easily overwhelmed and kinda sensitive,, might\
+run away from you if i get stupid TT soz abt that,,,\
 i like nso and other tortured girl media so if ur the same\
 *please!* talk to me!!!!!!! i also dont mind just idling\
 2gether in silence for like swag points :333\
