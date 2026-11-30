@@ -23,11 +23,34 @@ ___
 u can call me pretty much whateva tho :3\
 im super easily overwhelmed and kinda sensitive,, might\
 run away from you if i get stupid TT soz abt that,,,\
-i like nso and other tortured girl media so if ur the same\
+i like tortured girl media so if ur the same\
 *please!* talk to me!!!!!!! i also dont mind just idling\
 2gether in silence for like swag points :333\
 if u read this far,, this must be true love!!!!!!!!\
 (jk :3 ty hehe,,)
 ____
+<img src="https://github.com/bakatantan/assets/blob/main/waiting.gif?raw=true" width=300 align=right> 
+
+<div align=center> 
+  
+![Nukos fighting! Someone stop them!!!](nukoFight.gif) ![more nukos fighting!!!! god why are they doing this!!!](nukoFight2.gif) ![a concerened nuko demanding they cease their fighting!](nukoStopItやめて.gif)**....MORE ABT ME!!....**![a nuko shouting good luck!](goodluck.gif) ![a nuko running around frantically, he looks very stressed](stressednuko.gif)
+___
+
+<div align=left>
+   
+```
+media i like: 
+Haibane Renmei, NSO/NGO, Hookah Haze,
+Boogiepop Phantom, Nier, Evangelion,
+Girls Last Tour, Vocaloid, K-ON,
+Zombieland Saga + Revenge, Mariaholic,
+Akuma no Riddle, Maid Cafe on Electric St,
+Naruto, Yurikuma, I love your cruddy,
+Paprika, Wonder Egg Priority,
+Gravity Rush 1+2, Mardock Scramble,
+Serial Experiments Lain
+(theres more but im braindead,,,)
+```
+___
 > **WARNING**
 > This pony likes to run away a lot when she's nervous!!! If she dashes on you, feel free to shake ur head all disappointed like, she will feel it and know she needs to do better ^^
