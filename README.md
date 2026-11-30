@@ -26,7 +26,7 @@ run away from you if i get stupid TT soz abt that,,,\
 i like nso and other tortured girl media so if ur the same\
 *please!* talk to me!!!!!!! i also dont mind just idling\
 2gether in silence for like swag points :333\
-if u read this far,, GET OUT OF HERE U NERD!!!!!!!!\
+if u read this far,, this must be true love!!!!!!!!\
 (jk :3 ty hehe,,)
 ____
 > **WARNING**
