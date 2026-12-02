@@ -54,3 +54,5 @@ Serial Experiments Lain
 ___
 > **WARNING**
 > This pony likes to run away a lot when she's nervous!!! If she dashes on you, feel free to shake ur head all disappointed like, she will feel it and know she needs to do better ^^
+
+<img source="https://github.com/bakatantan/assets/blob/main/ponytownsketch.png?raw=true" width=100 align=center>
