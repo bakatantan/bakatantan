@@ -29,7 +29,7 @@ i like tortured girl media so if ur the same\
 if u read this far,, this must be true love!!!!!!!!\
 (jk :3 ty hehe,,)
 ____
-<img src="https://github.com/bakatantan/assets/blob/main/waiting.gif?raw=true" width=300 align=right> 
+<img src="https://github.com/bakatantan/assets/blob/main/waiting.gif?raw=true" width=300 align=left> 
 
 <div align=center> 
   
